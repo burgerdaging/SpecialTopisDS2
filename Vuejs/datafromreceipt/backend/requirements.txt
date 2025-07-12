@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+Pillow # For image handling before OCR
+pytesseract # Python wrapper for Tesseract
+# For OCR output parsing (if using hOCR)
+beautifulsoup4
+lxml
+# For NLP/Extraction
+spacy
+# For Gemini
+google-generativeai
+# For Langchain
+langchain
+langchain-google-genai
+# For vector store (if using RAG)
+chromadb # Or pinecone, faiss, etc.
