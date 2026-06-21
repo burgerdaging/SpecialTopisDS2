@@ -12,3 +12,11 @@ checkpoints/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Section C generated figures (regenerated on each run)
+section_c_*.png
