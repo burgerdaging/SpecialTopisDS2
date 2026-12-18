@@ -1,0 +1,45 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+myenv/
+.myenv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit secrets (API keys, passwords)
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+.env.*
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+
+# Large data and model files (remove these lines if you want them in the repo)
+# *.csv
+# *.pkl
+# *.joblib
+# data/raw/
